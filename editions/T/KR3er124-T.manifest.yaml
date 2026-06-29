@@ -1,0 +1,22 @@
+canonical_identifier: bkk:krp/KR3er124/T/v1
+canonical_location: https://kanripo.org/bkk/KR3er124/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 醫學要則
+  identifiers:
+    krp: KR3er124
+  tags:
+    kr-categories: KR3er
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3er124.xml
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 1, filename: KR3er124_001-T.yaml, hash: 'sha256:cdce69bb1be1e499d577ba46a26b0791413345f25086366984ad665e5ed045fc'}
+table_of_contents: []
+hash: sha256:48706f3f4c87b588405422e630f6853d27d8278cd977833ae1e95b1536bfa73d

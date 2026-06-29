@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3er124/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 醫學要則
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR3er124.xml
+hash: sha256:cdce69bb1be1e499d577ba46a26b0791413345f25086366984ad665e5ed045fc
